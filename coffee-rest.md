@@ -80,7 +80,22 @@ Result:
 ```
 
 ## DELETE /locations/{id} Deletes a coffee shop
-TBD
+
+http://localhost:3000/locations/5
+
+Response:
+```
+{
+    "message": "Success",
+    "coffeeShop": {
+        "id": 5,
+        "name": "Blue Bottle Coffee",
+        "address": "315 Linden St",
+        "latitude": "37.776407",
+        "longitude": "-122.42325067520142"
+    }
+}
+```
 
 ## PUT /locations/{id} - Updates an existing coffee shop
 TBD

@@ -130,5 +130,14 @@ Result:
 http://localhost:3000/locations/address/1600 Amphitheatre Parkway, Mountain View, CA
 
 ```
-TBD
+{
+    "message": "Philz Coffee is 6934 meters away",
+    "coffeeShop": {
+        "id": 57,
+        "name": "Philz Coffee",
+        "address": "125 S Frances St, Sunnyvale",
+        "latitude": "37.377290",
+        "longitude": "-122.031438"
+    }
+}
 ```

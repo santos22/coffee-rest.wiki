@@ -79,9 +79,11 @@ Result:
 }
 ```
 
-DELETE /locations/{id} Deletes a coffee shop
+## DELETE /locations/{id} Deletes a coffee shop
+TBD
 
-PUT /locations/{id} - Updates an existing coffee shop
+## PUT /locations/{id} - Updates an existing coffee shop
+TBD
 
 ## GET /locations/address/{address}
 

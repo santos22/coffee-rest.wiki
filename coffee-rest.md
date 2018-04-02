@@ -2,13 +2,38 @@ Welcome to the coffee-rest wiki!
 
 The following examples were made using the Postman app
 
-POST /locations - Adds a new coffee shop to the list
+## POST /locations
 
+http://localhost:3000/locations
+```
+{
+    "name": "Philz Coffee",
+    "address": "125 S Frances St, Sunnyvale",
+    "latitude": "37.377290",
+    "longitude": "-122.031438"
+}
+```
+
+Result
+```
+{
+    "message": "Success",
+    "coffeeShop": {
+        "id": 57,
+        "name": "Philz Coffee",
+        "address": "125 S Frances St, Sunnyvale",
+        "latitude": "37.377290",
+        "longitude": "-122.031438"
+    }
+}
+```
 GET /locations - Finds all coffee shops
 
 ## GET /locations/{id}
 
 http://localhost:3000/locations/45
+
+Result:
 ```
 {
     "message": "Success",

@@ -129,6 +129,9 @@ Result:
 
 http://localhost:3000/locations/address/1600 Amphitheatre Parkway, Mountain View, CA
 
+The result of calling this endpoint currently logs the following: **Philz Coffee is 6934 meters away**
+
+An ideal result would be the following:
 ```
 {
     "message": "Philz Coffee is 6934 meters away",

@@ -5,6 +5,8 @@ The following examples were made using the Postman app
 ## POST /locations
 
 http://localhost:3000/locations
+
+JSON payload to POST:
 ```
 {
     "name": "Philz Coffee",
@@ -14,7 +16,7 @@ http://localhost:3000/locations
 }
 ```
 
-Result
+Result>
 ```
 {
     "message": "Success",

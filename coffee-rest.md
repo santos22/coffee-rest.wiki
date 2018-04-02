@@ -29,7 +29,37 @@ Result:
     }
 }
 ```
-GET /locations - Finds all coffee shops
+## GET /locations
+
+http://localhost:3000/locations
+
+Result:
+```
+[
+    {
+        "id": 1,
+        "name": "Equator Coffees & Teas",
+        "address": "986 Market St",
+        "latitude": "37.782394430549445",
+        "longitude": "-122.40997343121123"
+    },
+    {
+        "id": 2,
+        "name": "Snowbird Coffee",
+        "address": "1352A 9th Ave",
+        "latitude": "37.76309350825185",
+        "longitude": "-122.46623159512482"
+    },
+    ...
+   {
+        "id": 56,
+        "name": "Chapel Hill Coffee Co.",
+        "address": "670 Commercial St",
+        "latitude": "37.794096040757196",
+        "longitude": "-122.40423200906335"
+    }
+]
+```
 
 ## GET /locations/{id}
 
@@ -53,4 +83,10 @@ DELETE /locations/{id} Deletes a coffee shop
 
 PUT /locations/{id} - Updates an existing coffee shop
 
-GET /locations/address/{address} - Finds the nearest coffee shop based on entered address
+## GET /locations/address/{address}
+
+http://localhost:3000/locations/address/1600 Amphitheatre Parkway, Mountain View, CA
+
+```
+TBD
+```

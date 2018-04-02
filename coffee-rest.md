@@ -79,7 +79,7 @@ Result:
 }
 ```
 
-## DELETE /locations/{id} Deletes a coffee shop
+## DELETE /locations/{id}
 
 http://localhost:3000/locations/5
 
@@ -97,8 +97,33 @@ Response:
 }
 ```
 
-## PUT /locations/{id} - Updates an existing coffee shop
-TBD
+## PUT /locations/{id}
+
+http://localhost:3000/locations/2
+
+JSON payload to POST:
+```
+{
+    "name": "The Human Bean of Reno",
+    "address": "8050 S Virginia St",
+    "latitude": "39.454300",
+    "longitude": "-119.777674"
+}
+```
+
+Result:
+```
+{
+    "message": "Success",
+    "coffeeShop": {
+        "id": 2,
+        "name": "The Human Bean of Reno",
+        "address": "8050 S Virginia St",
+        "latitude": "39.454300",
+        "longitude": "-119.777674"
+    }
+}
+```
 
 ## GET /locations/address/{address}
 

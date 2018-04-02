@@ -16,7 +16,7 @@ JSON payload to POST:
 }
 ```
 
-Result>
+Result:
 ```
 {
     "message": "Success",

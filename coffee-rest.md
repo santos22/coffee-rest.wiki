@@ -16,7 +16,7 @@ JSON payload to POST:
 }
 ```
 
-Result:
+Response:
 ```
 {
     "message": "Success",
@@ -33,7 +33,7 @@ Result:
 
 http://localhost:3000/locations
 
-Result:
+Response:
 ```
 [
     {
@@ -65,7 +65,7 @@ Result:
 
 http://localhost:3000/locations/45
 
-Result:
+Response:
 ```
 {
     "message": "Success",
@@ -111,7 +111,7 @@ JSON payload to POST:
 }
 ```
 
-Result:
+Response:
 ```
 {
     "message": "Success",
@@ -129,9 +129,7 @@ Result:
 
 http://localhost:3000/locations/address/1600 Amphitheatre Parkway, Mountain View, CA
 
-The result of calling this endpoint currently logs the following: **Philz Coffee is 6934 meters away**
-
-An ideal result would be the following:
+Response:
 ```
 {
     "message": "Philz Coffee is 6934 meters away",

@@ -135,7 +135,7 @@ An ideal result would be the following:
 ```
 {
     "message": "Philz Coffee is 6934 meters away",
-    "coffeeShop": {
+    "nearestCoffeeShop": {
         "id": 57,
         "name": "Philz Coffee",
         "address": "125 S Frances St, Sunnyvale",
